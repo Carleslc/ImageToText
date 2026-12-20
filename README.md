@@ -4,7 +4,7 @@ OCR ([*Optical Character Recognition*](https://en.wikipedia.org/wiki/Optical_cha
 
 The Vision API can detect and extract text from images.
 
-[![ko-fi](https://www.ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C2VFGD)
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/C0C2VFGD)
 
 ## Install
 
